@@ -7,10 +7,10 @@
     <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
         <!-- Aloqa formasi -->
         <div>
-            <h1 class="text-4xl md:text-5xl font-serif font-bold text-dark mb-6">Biz bilan <span class="text-gold">bog'laning</span></h1>
-            <p class="text-gray-600 mb-10">Stol band qilish, tadbirlar yoki savollar uchun xabar qoldiring.</p>
+            <h1 class="text-4xl md:text-5xl font-serif font-bold text-dark mb-6">Biz bilan <span class="text-gold">boğlaning</span></h1>
+            <p class="text-gray-600 mb-10">Stol band qiliş, tadbirlar yoki savollar uçun xabar qoldiring.</p>
 
-            <form class="space-y-6" onsubmit="event.preventDefault(); alert('Xabaringiz qabul qilindi! Tez orada bog\'lanamiz.');">
+            <form class="space-y-6" onsubmit="event.preventDefault(); alert('Xabaringiz qabul qilindi! Tez orada boğlanamiz.');">
                 <div>
                     <label class="block text-sm font-medium text-gray-700 mb-2">Ismingiz</label>
                     <input type="text" placeholder="Ism va familiya" class="w-full px-5 py-3 border border-gray-200 rounded-xl focus:outline-hidden focus:ring-2 focus:ring-gold focus:border-transparent transition">
@@ -24,7 +24,7 @@
                     <textarea rows="4" placeholder="Xabaringizni yozing..." class="w-full px-5 py-3 border border-gray-200 rounded-xl focus:outline-hidden focus:ring-2 focus:ring-gold focus:border-transparent"></textarea>
                 </div>
                 <button type="submit" class="w-full bg-gold text-white font-semibold py-4 rounded-xl hover:bg-amber-700 transition shadow-lg text-lg">
-                    Jo'natish <i class="fas fa-paper-plane ml-2"></i>
+                    Jönatiş <i class="fas fa-paper-plane ml-2"></i>
                 </button>
             </form>
         </div>
@@ -37,7 +37,7 @@
                     <i class="fas fa-map-marker-alt text-gold text-xl mt-1"></i>
                     <div>
                         <p class="font-semibold">Manzil</p>
-                        <p>Toshkent sh., Amir Temur ko'chasi, 55-uy</p>
+                        <p>Toşkent ş., Amir Temur köçasi, 55-uy</p>
                     </div>
                 </div>
                 <div class="flex items-start gap-4">
@@ -51,8 +51,8 @@
                 <div class="flex items-start gap-4">
                     <i class="fas fa-clock text-gold text-xl mt-1"></i>
                     <div>
-                        <p class="font-semibold">Ish vaqti</p>
-                        <p>Dushanba - Yakshanba: 10:00 – 23:00</p>
+                        <p class="font-semibold">Iş vaqti</p>
+                        <p>Duşanba - Yakşanba: 10:00 – 23:00</p>
                     </div>
                 </div>
                 <div class="flex items-start gap-4">
@@ -74,7 +74,7 @@
                     allowfullscreen=""
                     loading="lazy"
                     referrerpolicy="no-referrer-when-downgrade"
-                    title="Restoran joylashuvi">
+                    title="Restoran joylaşuvi">
                 </iframe>
             </div>
 

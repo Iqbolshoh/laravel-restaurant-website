@@ -7,7 +7,7 @@
 ![Tests](https://img.shields.io/badge/tests-PHPUnit-3C9CD7?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
 
-A four-page restaurant website built with **Laravel 13, Blade and Tailwind CSS 4**: a full-screen photo hero, a priced menu, a team page and a contact page with a form and a map. The cream-and-gold design works from a 390 px phone up to a wide desktop. The interface is in **Uzbek** (prices in so'm).
+A four-page restaurant website built with **Laravel 13, Blade and Tailwind CSS 4**: a full-screen photo hero, a priced menu, a team page and a contact page with a form and a map. The cream-and-gold design works from a 390 px phone up to a wide desktop. The interface is in **Uzbek**, written in the new Latin alphabet (ö, ğ, ş, ç), with prices in söm.
 
 > ℹ️ This is a front-end / Blade project. The dishes, prices, team and address are written directly in the Blade views. There is no database model or admin panel, and the contact form shows a confirmation in the browser without sending anything to a server.
 
