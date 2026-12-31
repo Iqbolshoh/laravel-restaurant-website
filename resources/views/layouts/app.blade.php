@@ -61,17 +61,17 @@
                 </div>
 
                 <div class="md:hidden flex items-center">
-                    <button id="mobile-menu-button" class="text-dark focus:outline-hidden text-2xl">
+                    <button id="mobile-menu-button" type="button" aria-label="Menu" aria-controls="mobile-menu" class="text-dark focus:outline-hidden text-2xl">
                         <i class="fas fa-bars"></i>
                     </button>
                 </div>
             </div>
 
             <div id="mobile-menu" class="md:hidden hidden mobile-menu pb-4 pt-2 space-y-3 bg-white/95">
-                <a href="/" class="block py-2 px-3 rounded-lg bg-softgray font-medium text-gold">Bosh sahifa</a>
-                <a href="/menu" class="block py-2 px-3 rounded-lg hover:bg-softgray font-medium">Menyu</a>
-                <a href="/team" class="block py-2 px-3 rounded-lg hover:bg-softgray font-medium">Jamoa</a>
-                <a href="/contact" class="block py-2 px-3 rounded-lg hover:bg-softgray font-medium">Aloqa</a>
+                @foreach (['/' => 'Bosh sahifa', 'menu' => 'Menyu', 'team' => 'Jamoa', 'contact' => 'Aloqa'] as $path => $label)
+                    <a href="{{ $path === '/' ? '/' : '/' . $path }}"
+                        class="block py-2 px-3 rounded-lg font-medium {{ request()->is($path) ? 'bg-softgray text-gold' : 'hover:bg-softgray' }}">{{ $label }}</a>
+                @endforeach
                 <a href="/contact" class="block w-full text-center bg-gold text-white py-3 rounded-full font-semibold mt-2">Stol band qilish</a>
             </div>
         </div>
@@ -128,7 +128,7 @@
                 </div>
             </div>
             <div class="border-t border-gray-700 mt-10 pt-6 text-sm text-center">
-                &copy; 2026 Restoran Website Restorani. Barcha huquqlar himoyalangan.
+                &copy; 2026 Restoran Website. Barcha huquqlar himoyalangan.
             </div>
         </div>
     </footer>
