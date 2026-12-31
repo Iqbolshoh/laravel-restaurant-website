@@ -5,7 +5,7 @@
 @section('content')
 <div class="bg-white py-16 md:py-24">
     <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
-        <!-- Aloqa formasi -->
+        <!-- Contact form -->
         <div>
             <h1 class="text-4xl md:text-5xl font-serif font-bold text-dark mb-6">Biz bilan <span class="text-gold">boğlaning</span></h1>
             <p class="text-gray-600 mb-10">Stol band qiliş, tadbirlar yoki savollar uçun xabar qoldiring.</p>
@@ -29,7 +29,7 @@
             </form>
         </div>
 
-        <!-- Manzil va aloqa ma'lumotlari -->
+        <!-- Address and contact details -->
         <div class="bg-softgray p-8 rounded-2xl shadow-xs">
             <h2 class="text-2xl font-serif font-bold mb-6">Manzil va aloqa</h2>
             <div class="space-y-6 text-gray-700">
@@ -78,7 +78,7 @@
                 </iframe>
             </div>
 
-            <!-- Ijtimoiy tarmoqlar -->
+            <!-- Social networks -->
             <div class="flex gap-4 mt-6 text-2xl">
                 <a href="#" class="text-gold hover:text-amber-700 transition" aria-label="Instagram">
                     <i class="fab fa-instagram"></i>
