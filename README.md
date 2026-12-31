@@ -7,9 +7,9 @@
 ![Tests](https://img.shields.io/badge/tests-PHPUnit-3C9CD7?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
 
-A four-page restaurant website built with **Laravel 13, Blade and Tailwind CSS 4**: a full-screen photo hero, a priced menu, a team page and a contact page with a form and a map. The cream-and-gold design works from a 390 px phone up to a wide desktop. The interface is in **Uzbek**, written in the new Latin alphabet (ö, ğ, ş, ç), with prices in söm.
+A four-page restaurant website built with **Laravel 13, Blade and Tailwind CSS 4**: a full-screen photo hero, a priced menu, a team page and a contact page with a validated form and a map. The cream-and-gold design works from a 390 px phone up to a wide desktop. The interface is in **Uzbek**, written in the new Latin alphabet (ö, ğ, ş, ç), with prices in söm.
 
-> ℹ️ This is a front-end / Blade project. The dishes, prices, team and address are written directly in the Blade views. There is no database model or admin panel, and the contact form shows a confirmation in the browser without sending anything to a server.
+> ℹ️ This is a front-end / Blade project. The dishes, prices, team and address are written directly in the Blade views. There is no database model or admin panel, and the contact form checks its fields in the browser and shows a confirmation without sending anything to a server.
 
 ![Home page](./screenshots/home-hero.png)
 
@@ -30,11 +30,13 @@ A four-page restaurant website built with **Laravel 13, Blade and Tailwind CSS 4
 - 🏠 **Home page**: full-screen photo hero with two call-to-action buttons, a three-card "Why us" section with a hover lift, and four favourite dishes.
 - 📋 **Menu**: Uzbek national dishes and European dishes side by side with descriptions and prices, plus a drinks grid (14 items).
 - 👨‍🍳 **Team**: four staff cards with a round photo, role and short bio.
-- 📬 **Contact page**: name, phone and message form, address, phone numbers, email, opening hours, an embedded Google Map and social icons.
+- 📬 **Contact form**: labelled name, phone and message fields with inline error messages, focus on the first wrong field and a green confirmation banner.
+- 📍 **Contact details**: address, clickable phone numbers and email, opening hours, an embedded Google Map and social icons.
 - 🧭 **Sticky header**: translucent blurred navbar; the current page is highlighted in the desktop nav, the mobile menu and the footer.
-- 📱 **Responsive**: burger menu on phones, grids from one column up to four on desktop.
+- 📱 **Responsive**: burger menu with `aria-expanded` on phones, grids from one column up to four on desktop.
 - 🚫 **Custom 404 page** in the same style, with a link back home.
 - 🎨 **Design tokens**: `gold`, `dark`, `cream` and `softgray` colours plus Inter and Playfair Display fonts, defined once in Tailwind's `@theme`.
+- 🧪 **Feature tests** for every page title, the contact form markup and the 404 page.
 
 ## 📸 Screenshots
 
@@ -47,6 +49,8 @@ A four-page restaurant website built with **Laravel 13, Blade and Tailwind CSS 4
 | ![Team](./screenshots/team.png) | ![Contact](./screenshots/contact.png) |
 | **Hero** | **"Why us" cards (hover)** |
 | ![Hero](./screenshots/home-hero.png) | ![Why us hover](./screenshots/home-why-us-hover.png) |
+| **Contact form: errors** | **Contact form: sent** |
+| ![Contact form errors](./screenshots/contact-form-errors.png) | ![Contact form success](./screenshots/contact-form-success.png) |
 | **404 page** | |
 | ![404](./screenshots/404.png) | |
 
@@ -61,8 +65,8 @@ A four-page restaurant website built with **Laravel 13, Blade and Tailwind CSS 4
 | Home | Navigation | Menu | Team |
 | :---: | :---: | :---: | :---: |
 | <img src="./screenshots/mobile-home.png" alt="Mobile home" width="190"> | <img src="./screenshots/mobile-navigation.png" alt="Mobile navigation" width="190"> | <img src="./screenshots/mobile-menu.png" alt="Mobile menu page" width="190"> | <img src="./screenshots/mobile-team.png" alt="Mobile team" width="190"> |
-| **Contact** | **404** | | |
-| <img src="./screenshots/mobile-contact.png" alt="Mobile contact" width="190"> | <img src="./screenshots/mobile-404.png" alt="Mobile 404" width="190"> | | |
+| **Contact** | **Form errors** | **404** | |
+| <img src="./screenshots/mobile-contact.png" alt="Mobile contact" width="190"> | <img src="./screenshots/mobile-contact-errors.png" alt="Mobile form errors" width="190"> | <img src="./screenshots/mobile-404.png" alt="Mobile 404" width="190"> | |
 
 ## 🧭 How to Use
 
@@ -148,10 +152,10 @@ laravel-restaurant-website/
 │       ├── home.blade.php          # Hero, "why us", favourite dishes
 │       ├── menu.blade.php          # Uzbek and European dishes, drinks
 │       ├── team.blade.php          # Staff cards
-│       ├── contact.blade.php       # Form, contact details, Google Map
+│       ├── contact.blade.php       # Validated form, contact details, Google Map
 │       └── errors/404.blade.php    # Custom 404 page
 ├── routes/web.php                  # /, /menu, /team, /contact
-├── tests/                          # PHPUnit tests
+├── tests/Feature/ExampleTest.php   # Page, form and 404 tests
 ├── screenshots/                    # Images used in this README
 └── vite.config.js
 ```
@@ -175,7 +179,7 @@ laravel-restaurant-website/
 Contributions are welcome! Good next steps:
 
 - 🗃 move dishes and categories into `Dish` / `Category` models with migrations and seeders, and render the menu with `@foreach`;
-- 📨 send the contact form to a controller that validates it and stores messages or table bookings;
+- 📨 send the contact form to a controller that also validates it on the server and stores messages or table bookings;
 - 🔐 add a small admin panel to edit the menu and the team;
 - 🌍 add Russian and English translations with Laravel's localisation;
 - 🖼 pick home page photos that match the dish names.
