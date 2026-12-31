@@ -35,7 +35,7 @@
                 <nav class="hidden md:flex items-center gap-8 font-medium text-gray-700">
                     <a href="/"
                         class="{{ request()->is('/') ? 'text-gold border-gold' : 'hover:text-gold border-transparent' }} border-b-2 pb-1 transition">
-                        Bosh sahifa
+                        Boş sahifa
                     </a>
 
                     <a href="/menu"
@@ -56,7 +56,7 @@
 
                 <div class="hidden md:block">
                     <a href="/contact" class="bg-gold text-white px-6 py-2.5 rounded-full font-semibold hover:bg-amber-700 transition shadow-md hover:shadow-lg text-sm">
-                        Stol band qilish
+                        Stol band qiliş
                     </a>
                 </div>
 
@@ -68,11 +68,11 @@
             </div>
 
             <div id="mobile-menu" class="md:hidden hidden mobile-menu pb-4 pt-2 space-y-3 bg-white/95">
-                @foreach (['/' => 'Bosh sahifa', 'menu' => 'Menyu', 'team' => 'Jamoa', 'contact' => 'Aloqa'] as $path => $label)
+                @foreach (['/' => 'Boş sahifa', 'menu' => 'Menyu', 'team' => 'Jamoa', 'contact' => 'Aloqa'] as $path => $label)
                     <a href="{{ $path === '/' ? '/' : '/' . $path }}"
                         class="block py-2 px-3 rounded-lg font-medium {{ request()->is($path) ? 'bg-softgray text-gold' : 'hover:bg-softgray' }}">{{ $label }}</a>
                 @endforeach
-                <a href="/contact" class="block w-full text-center bg-gold text-white py-3 rounded-full font-semibold mt-2">Stol band qilish</a>
+                <a href="/contact" class="block w-full text-center bg-gold text-white py-3 rounded-full font-semibold mt-2">Stol band qiliş</a>
             </div>
         </div>
     </header>
@@ -95,7 +95,7 @@
                         <li>
                             <a href="/"
                                 class="{{ request()->url() == url('/') ? 'text-gold' : 'hover:text-gold transition' }}">
-                                Bosh sahifa
+                                Boş sahifa
                             </a>
                         </li>
 
@@ -122,13 +122,13 @@
                     </ul>
                 </div>
                 <div>
-                    <h4 class="text-white font-semibold mb-4">Ish vaqti</h4>
+                    <h4 class="text-white font-semibold mb-4">Iş vaqti</h4>
                     <p class="text-sm">Har kuni 10:00 – 23:00</p>
                     <p class="text-sm mt-2">+998 71 200 10 10</p>
                 </div>
             </div>
             <div class="border-t border-gray-700 mt-10 pt-6 text-sm text-center">
-                &copy; 2026 Restoran Website. Barcha huquqlar himoyalangan.
+                &copy; 2026 Restoran Website. Barça huquqlar himoyalangan.
             </div>
         </div>
     </footer>

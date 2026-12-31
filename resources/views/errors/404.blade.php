@@ -16,10 +16,10 @@
         <div class="text-center max-w-2xl mx-auto">
             <div class="text-8xl md:text-9xl font-serif font-bold text-gold mb-6">404</div>
             <h1 class="text-3xl md:text-4xl font-serif font-bold text-dark mb-4">Sahifa topilmadi</h1>
-            <p class="text-gray-600 text-lg mb-8">Kechirasiz, siz qidirayotgan sahifa mavjud emas.</p>
+            <p class="text-gray-600 text-lg mb-8">Keçirasiz, siz qidirayotgan sahifa mavjud emas.</p>
             <div class="flex flex-col sm:flex-row gap-4 justify-center">
                 <a href="/" class="bg-gold hover:bg-amber-600 text-white font-semibold px-8 py-4 rounded-full text-lg transition">
-                    Bosh sahifaga qaytish
+                    Boş sahifaga qaytiş
                 </a>
             </div>
         </div>
