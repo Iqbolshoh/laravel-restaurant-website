@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Menu | Restoran Website')
+@section('title', 'Menyu | Restoran Website')
 
 @section('content')
 <div class="bg-white py-16 md:py-24">

@@ -61,7 +61,7 @@
                 </div>
 
                 <div class="md:hidden flex items-center">
-                    <button id="mobile-menu-button" type="button" aria-label="Menu" aria-controls="mobile-menu" class="text-dark focus:outline-hidden text-2xl">
+                    <button id="mobile-menu-button" type="button" aria-label="Menu" aria-controls="mobile-menu" aria-expanded="false" class="text-dark focus:outline-hidden text-2xl">
                         <i class="fas fa-bars"></i>
                     </button>
                 </div>
@@ -124,7 +124,7 @@
                 <div>
                     <h4 class="text-white font-semibold mb-4">Iş vaqti</h4>
                     <p class="text-sm">Har kuni 10:00 – 23:00</p>
-                    <p class="text-sm mt-2">+998 71 200 10 10</p>
+                    <p class="text-sm mt-2"><a href="tel:+998712001010" class="hover:text-gold transition">+998 71 200 10 10</a></p>
                 </div>
             </div>
             <div class="border-t border-gray-700 mt-10 pt-6 text-sm text-center">
@@ -135,7 +135,8 @@
 
     <script>
         document.getElementById('mobile-menu-button').addEventListener('click', function() {
-            document.getElementById('mobile-menu').classList.toggle('hidden');
+            const hidden = document.getElementById('mobile-menu').classList.toggle('hidden');
+            this.setAttribute('aria-expanded', hidden ? 'false' : 'true');
         });
     </script>
 </body>

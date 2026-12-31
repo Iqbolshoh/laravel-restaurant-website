@@ -10,23 +10,57 @@
             <h1 class="text-4xl md:text-5xl font-serif font-bold text-dark mb-6">Biz bilan <span class="text-gold">boğlaning</span></h1>
             <p class="text-gray-600 mb-10">Stol band qiliş, tadbirlar yoki savollar uçun xabar qoldiring.</p>
 
-            <form class="space-y-6" onsubmit="event.preventDefault(); alert('Xabaringiz qabul qilindi! Tez orada boğlanamiz.');">
+            <div id="contact-success" role="status" aria-live="polite" class="hidden mb-6 rounded-xl border border-green-200 bg-green-50 px-5 py-4 text-green-800">
+                <i class="fas fa-check-circle mr-2"></i>
+                <span>Xabaringiz qabul qilindi! Tez orada boğlanamiz.</span>
+            </div>
+
+            <form id="contact-form" class="space-y-6" novalidate>
                 <div>
-                    <label class="block text-sm font-medium text-gray-700 mb-2">Ismingiz</label>
-                    <input type="text" placeholder="Ism va familiya" class="w-full px-5 py-3 border border-gray-200 rounded-xl focus:outline-hidden focus:ring-2 focus:ring-gold focus:border-transparent transition">
+                    <label for="contact-name" class="block text-sm font-medium text-gray-700 mb-2">Ismingiz</label>
+                    <input id="contact-name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="100" placeholder="Ism va familiya" aria-describedby="contact-name-error" class="w-full px-5 py-3 border border-gray-200 rounded-xl focus:outline-hidden focus:ring-2 focus:ring-gold focus:border-transparent transition aria-[invalid=true]:border-red-500">
+                    <p id="contact-name-error" class="field-error hidden mt-2 text-sm text-red-600">Ismingizni kiriting (kamida 2 ta harf).</p>
                 </div>
                 <div>
-                    <label class="block text-sm font-medium text-gray-700 mb-2">Telefon raqam</label>
-                    <input type="tel" placeholder="+998 XX XXX XX XX" class="w-full px-5 py-3 border border-gray-200 rounded-xl focus:outline-hidden focus:ring-2 focus:ring-gold focus:border-transparent">
+                    <label for="contact-phone" class="block text-sm font-medium text-gray-700 mb-2">Telefon raqam</label>
+                    <input id="contact-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required pattern="\+?[0-9 \(\)\-]{9,20}" placeholder="+998 XX XXX XX XX" aria-describedby="contact-phone-error" class="w-full px-5 py-3 border border-gray-200 rounded-xl focus:outline-hidden focus:ring-2 focus:ring-gold focus:border-transparent transition aria-[invalid=true]:border-red-500">
+                    <p id="contact-phone-error" class="field-error hidden mt-2 text-sm text-red-600">Telefon raqamni töğri kiriting, masalan +998 90 123 45 67.</p>
                 </div>
                 <div>
-                    <label class="block text-sm font-medium text-gray-700 mb-2">Xabar matni</label>
-                    <textarea rows="4" placeholder="Xabaringizni yozing..." class="w-full px-5 py-3 border border-gray-200 rounded-xl focus:outline-hidden focus:ring-2 focus:ring-gold focus:border-transparent"></textarea>
+                    <label for="contact-message" class="block text-sm font-medium text-gray-700 mb-2">Xabar matni</label>
+                    <textarea id="contact-message" name="message" rows="4" required minlength="5" maxlength="2000" placeholder="Xabaringizni yozing..." aria-describedby="contact-message-error" class="w-full px-5 py-3 border border-gray-200 rounded-xl focus:outline-hidden focus:ring-2 focus:ring-gold focus:border-transparent transition aria-[invalid=true]:border-red-500"></textarea>
+                    <p id="contact-message-error" class="field-error hidden mt-2 text-sm text-red-600">Xabar matnini yozing (kamida 5 ta belgi).</p>
                 </div>
                 <button type="submit" class="w-full bg-gold text-white font-semibold py-4 rounded-xl hover:bg-amber-700 transition shadow-lg text-lg">
                     Jönatiş <i class="fas fa-paper-plane ml-2"></i>
                 </button>
             </form>
+
+            <script>
+                document.getElementById('contact-form').addEventListener('submit', function (event) {
+                    event.preventDefault();
+                    const form = event.target;
+                    const success = document.getElementById('contact-success');
+                    let firstInvalid = null;
+
+                    form.querySelectorAll('input, textarea').forEach(function (field) {
+                        if (field.value.trim() === '') field.value = '';
+                        const valid = field.checkValidity();
+                        field.setAttribute('aria-invalid', valid ? 'false' : 'true');
+                        document.getElementById(field.id + '-error').classList.toggle('hidden', valid);
+                        if (!valid && !firstInvalid) firstInvalid = field;
+                    });
+
+                    if (firstInvalid) {
+                        success.classList.add('hidden');
+                        firstInvalid.focus();
+                        return;
+                    }
+
+                    form.reset();
+                    success.classList.remove('hidden');
+                });
+            </script>
         </div>
 
         <!-- Address and contact details -->
@@ -44,8 +78,8 @@
                     <i class="fas fa-phone-alt text-gold text-xl mt-1"></i>
                     <div>
                         <p class="font-semibold">Telefon</p>
-                        <p>+998 71 200 10 10</p>
-                        <p>+998 90 123 45 67</p>
+                        <p><a href="tel:+998712001010" class="hover:text-gold transition">+998 71 200 10 10</a></p>
+                        <p><a href="tel:+998901234567" class="hover:text-gold transition">+998 90 123 45 67</a></p>
                     </div>
                 </div>
                 <div class="flex items-start gap-4">
@@ -59,7 +93,7 @@
                     <i class="fas fa-envelope text-gold text-xl mt-1"></i>
                     <div>
                         <p class="font-semibold">Email</p>
-                        <p>info@restoranwebsite.uz</p>
+                        <p><a href="mailto:info@restoranwebsite.uz" class="hover:text-gold transition">info@restoranwebsite.uz</a></p>
                     </div>
                 </div>
             </div>

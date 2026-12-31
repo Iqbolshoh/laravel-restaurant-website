@@ -86,7 +86,7 @@
             </div>
             <div class="bg-white rounded-2xl overflow-hidden shadow-md hover-lift">
                 <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=500&h=350&fit=crop&auto=format"
-                    alt="Kabob"
+                    alt="Şaşlik"
                     class="h-56 w-full object-cover"
                     loading="lazy"
                     width="500"
@@ -98,7 +98,7 @@
             </div>
             <div class="bg-white rounded-2xl overflow-hidden shadow-md hover-lift">
                 <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500&h=350&fit=crop&auto=format"
-                    alt="Salat"
+                    alt="Restoran Website salati"
                     class="h-56 w-full object-cover"
                     loading="lazy"
                     width="500"
