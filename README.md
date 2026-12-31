@@ -1,77 +1,91 @@
-# 🍽️ Restoran Website — Laravel Restaurant Landing Site
+# 🍽️ Restoran Website
 
 ![Laravel](https://img.shields.io/badge/Laravel-13-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-8.3+-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Status](https://img.shields.io/badge/status-learning_project-orange?style=flat-square)
+![Tests](https://img.shields.io/badge/tests-PHPUnit-3C9CD7?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
 
-**Restoran Website** is a four-page restaurant website built with **Laravel 13, Blade and Tailwind CSS 4**. It has an elegant cream-and-gold design, a full-screen photo hero, a priced menu, a team page and a contact page with a map. The interface is in **Uzbek** (prices in so'm).
+A four-page restaurant website built with **Laravel 13, Blade and Tailwind CSS 4**: a full-screen photo hero, a priced menu, a team page and a contact page with a form and a map. The cream-and-gold design works from a 390 px phone up to a wide desktop. The interface is in **Uzbek** (prices in so'm).
 
-> ℹ️ This is a front-end / Blade practice project. All content (dishes, prices, team, address) is **written directly in the Blade views**: there is no database model, admin panel or real booking yet. The contact form only shows a browser alert and sends nothing.
+> ℹ️ This is a front-end / Blade project. The dishes, prices, team and address are written directly in the Blade views. There is no database model or admin panel, and the contact form shows a confirmation in the browser without sending anything to a server.
 
-![Restoran Website home page](./screenshots/home.png)
+![Home page](./screenshots/home-hero.png)
 
 ## 📑 Table of Contents
 
-- [Features](#-features)
-- [Screenshots](#-screenshots)
-- [How to Use](#-how-to-use)
-- [Getting Started](#️-getting-started)
-- [Project Structure](#-project-structure)
-- [Technologies Used](#-technologies-used)
-- [Contributing](#-contributing)
-- [License](#-license)
-- [Connect with Me](#-connect-with-me)
+- [✨ Features](#-features)
+- [📸 Screenshots](#-screenshots)
+- [🧭 How to Use](#-how-to-use)
+- [🚀 Getting Started](#-getting-started)
+- [🗂 Structure](#-structure)
+- [🛠 Tech Stack](#-tech-stack)
+- [🤝 Contributing](#-contributing)
+- [📄 License](#-license)
+- [📬 Connect with Me](#-connect-with-me)
 
-## 🚀 Features
+## ✨ Features
 
-- 🏠 **Home page** — full-screen photo hero with *Menyuni ko'rish* / *Bog'lanish* buttons, a three-card "Why us" section and four favourite dishes.
-- 📜 **Menu** — two columns (*Milliy taomlar* — Uzbek dishes, *Yevropa oshxonasi* — European dishes) with descriptions and prices, plus a drinks grid. 14 items in total.
-- 👨‍🍳 **Team** — four staff cards with photo, role and short bio.
-- 📍 **Contact** — message form, address, phone numbers, opening hours, email, an embedded Google Map and social icons.
-- 🧭 **Sticky header** — translucent blurred navbar; the current page is highlighted on desktop, in the mobile menu and in the footer.
-- 📱 **Responsive** — burger menu on phones, grids from one column up to four on desktop.
+- 🏠 **Home page**: full-screen photo hero with two call-to-action buttons, a three-card "Why us" section with a hover lift, and four favourite dishes.
+- 📋 **Menu**: Uzbek national dishes and European dishes side by side with descriptions and prices, plus a drinks grid (14 items).
+- 👨‍🍳 **Team**: four staff cards with a round photo, role and short bio.
+- 📬 **Contact page**: name, phone and message form, address, phone numbers, email, opening hours, an embedded Google Map and social icons.
+- 🧭 **Sticky header**: translucent blurred navbar; the current page is highlighted in the desktop nav, the mobile menu and the footer.
+- 📱 **Responsive**: burger menu on phones, grids from one column up to four on desktop.
 - 🚫 **Custom 404 page** in the same style, with a link back home.
-- 🎨 **Design tokens** — `gold`, `dark`, `cream`, `softgray` colours and Inter + Playfair Display fonts defined once in Tailwind's `@theme`.
+- 🎨 **Design tokens**: `gold`, `dark`, `cream` and `softgray` colours plus Inter and Playfair Display fonts, defined once in Tailwind's `@theme`.
 
-## 👀 Screenshots
+## 📸 Screenshots
+
+### 🖥 Desktop
 
 | Home | Menu |
 | :---: | :---: |
 | ![Home](./screenshots/home.png) | ![Menu](./screenshots/menu.png) |
 | **Team** | **Contact** |
 | ![Team](./screenshots/team.png) | ![Contact](./screenshots/contact.png) |
+| **Hero** | **"Why us" cards (hover)** |
+| ![Hero](./screenshots/home-hero.png) | ![Why us hover](./screenshots/home-why-us-hover.png) |
 | **404 page** | |
 | ![404](./screenshots/404.png) | |
 
-| Mobile — home | Mobile — navigation | Mobile — menu |
-| :---: | :---: | :---: |
-| <img src="./screenshots/mobile-home.png" alt="Mobile home" width="240"> | <img src="./screenshots/mobile-menu-nav.png" alt="Mobile navigation" width="240"> | <img src="./screenshots/mobile-menu.png" alt="Mobile menu page" width="240"> |
+### 📟 Tablet
+
+| Home | Menu |
+| :---: | :---: |
+| <img src="./screenshots/tablet-home.png" alt="Tablet home" width="360"> | <img src="./screenshots/tablet-menu.png" alt="Tablet menu" width="360"> |
+
+### 📱 Mobile
+
+| Home | Navigation | Menu | Team |
+| :---: | :---: | :---: | :---: |
+| <img src="./screenshots/mobile-home.png" alt="Mobile home" width="190"> | <img src="./screenshots/mobile-navigation.png" alt="Mobile navigation" width="190"> | <img src="./screenshots/mobile-menu.png" alt="Mobile menu page" width="190"> | <img src="./screenshots/mobile-team.png" alt="Mobile team" width="190"> |
+| **Contact** | **404** | | |
+| <img src="./screenshots/mobile-contact.png" alt="Mobile contact" width="190"> | <img src="./screenshots/mobile-404.png" alt="Mobile 404" width="190"> | | |
 
 ## 🧭 How to Use
 
 | URL | Page |
 | --- | --- |
-| `/` | Home (*Bosh sahifa*) |
-| `/menu` | Menu with prices (*Menyu*) |
-| `/team` | Our team (*Jamoa*) |
-| `/contact` | Contact and map (*Aloqa*) — the *Stol band qilish* (book a table) button also leads here |
-| anything else | Custom 404 page |
+| `/` | 🏠 Home |
+| `/menu` | 📋 Menu with prices |
+| `/team` | 👨‍🍳 Our team |
+| `/contact` | 📬 Contact form, details and map (the "book a table" button in the header also leads here) |
+| anything else | 🚫 Custom 404 page |
 
 To change the content, edit the Blade views:
 
-- dishes and prices → `resources/views/menu.blade.php`
-- hero, "why us" cards, favourite dishes → `resources/views/home.blade.php`
-- staff → `resources/views/team.blade.php`
-- address, phones, map, social links → `resources/views/contact.blade.php`
-- restaurant name, navigation, footer → `resources/views/layouts/app.blade.php`
-- colours and fonts → the `@theme` block in `resources/css/app.css`
+- 🍲 dishes and prices → `resources/views/menu.blade.php`
+- 🏠 hero, "why us" cards, favourite dishes → `resources/views/home.blade.php`
+- 👨‍🍳 staff → `resources/views/team.blade.php`
+- 📍 form, address, phones, map, social links → `resources/views/contact.blade.php`
+- 🧭 restaurant name, navigation, footer → `resources/views/layouts/app.blade.php`
+- 🎨 colours and fonts → the `@theme` block in `resources/css/app.css`
 
-## 🛠️ Getting Started
+## 🚀 Getting Started
 
-### Requirements
+### ✅ Requirements
 
 - PHP **8.3+** with the usual Laravel extensions
 - Composer
@@ -84,33 +98,35 @@ git clone https://github.com/Iqbolshoh/laravel-restaurant-website.git
 cd laravel-restaurant-website
 ```
 
-### 2️⃣ Install and set up
+### 2️⃣ Install and configure
 
 ```bash
 composer install
 cp .env.example .env
 php artisan key:generate
-npm install
+npm ci
 npm run build
 ```
 
-The pages do not read the database. Laravel still stores sessions and cache in it by default, so either set up MySQL in `.env`, or use SQLite:
+The pages do not read the database, but Laravel keeps sessions and cache in it by default. The quickest setup is SQLite:
 
 ```bash
-# in .env: DB_CONNECTION=sqlite
+# in .env: DB_CONNECTION=sqlite (and comment out the other DB_* lines)
 touch database/database.sqlite
 php artisan migrate
 ```
 
+MySQL works too: create a database and put its name and credentials in `.env`.
+
 ### 3️⃣ Run it
 
 ```bash
-composer run dev   # server + queue + logs + Vite together
-# or simply
 php artisan serve
+# or the full dev stack: server + queue + logs + Vite with hot reload
+composer run dev
 ```
 
-Open <http://localhost:8000>.
+Open <http://127.0.0.1:8000>.
 
 > 💡 The layout loads the Vite bundle only when `public/build/manifest.json` (after `npm run build`) or `public/hot` (while `npm run dev` runs) exists. Without either, the pages render unstyled.
 
@@ -120,27 +136,27 @@ Open <http://localhost:8000>.
 php artisan test
 ```
 
-## 📂 Project Structure
+## 🗂 Structure
 
 ```
 laravel-restaurant-website/
 ├── resources/
-│   ├── css/app.css                 # Tailwind CSS 4 entry + @theme colours/fonts
+│   ├── css/app.css                 # Tailwind CSS 4 entry, @theme colours and fonts
 │   ├── js/app.js
 │   └── views/
 │       ├── layouts/app.blade.php   # Sticky header, mobile menu, footer
 │       ├── home.blade.php          # Hero, "why us", favourite dishes
-│       ├── menu.blade.php          # Uzbek + European dishes, drinks
+│       ├── menu.blade.php          # Uzbek and European dishes, drinks
 │       ├── team.blade.php          # Staff cards
 │       ├── contact.blade.php       # Form, contact details, Google Map
 │       └── errors/404.blade.php    # Custom 404 page
 ├── routes/web.php                  # /, /menu, /team, /contact
+├── tests/                          # PHPUnit tests
 ├── screenshots/                    # Images used in this README
-├── tests/
 └── vite.config.js
 ```
 
-## 🖥 Technologies Used
+## 🛠 Tech Stack
 
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
@@ -149,26 +165,29 @@ laravel-restaurant-website/
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Font Awesome](https://img.shields.io/badge/Font_Awesome-528DD7?style=for-the-badge&logo=fontawesome&logoColor=white)
 
-Photos are loaded from [Unsplash](https://unsplash.com); fonts from Google Fonts.
+- ⚙️ **Backend**: Laravel 13 routes returning Blade views
+- 🎨 **Styling**: Tailwind CSS 4 through `@tailwindcss/vite`, Google Fonts (Inter, Playfair Display), Font Awesome icons
+- 🖼 **Photos**: [Unsplash](https://unsplash.com)
+- 🧪 **Tests**: PHPUnit 12
 
 ## 🤝 Contributing
 
-Contributions are welcome! Good next steps for this project:
+Contributions are welcome! Good next steps:
 
-- move dishes and categories into `Dish` / `Category` models with migrations and seeders, and render the menu with `@foreach`;
-- make the contact form real: a controller with validation that stores messages or table bookings;
-- add a small admin panel to edit the menu and team;
-- add Russian and English translations with Laravel's localisation;
-- match the home page photos to the dish names and add feature tests for every route.
+- 🗃 move dishes and categories into `Dish` / `Category` models with migrations and seeders, and render the menu with `@foreach`;
+- 📨 send the contact form to a controller that validates it and stores messages or table bookings;
+- 🔐 add a small admin panel to edit the menu and the team;
+- 🌍 add Russian and English translations with Laravel's localisation;
+- 🖼 pick home page photos that match the dish names.
 
 1. Fork the repository.
 2. Create a branch: `git checkout -b feature/my-idea`.
 3. Commit your changes: `git commit -m "Add my idea"`.
 4. Push the branch and open a pull request.
 
-## 📜 License
+## 📄 License
 
-This project is open-source and available under the [MIT License](./LICENSE).
+This project is open source under the [MIT License](./LICENSE).
 
 ## 📬 Connect with Me
 
@@ -178,6 +197,7 @@ This project is open-source and available under the [MIT License](./LICENSE).
 
 [![Website](https://img.shields.io/badge/Website-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://iqbolshoh.uz)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:iilhomjonov777@gmail.com)
+[![Phone](https://img.shields.io/badge/Phone-+998_99_779_93_33-0F9D58?style=for-the-badge&logo=phone&logoColor=white)](tel:+998997799333)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iqbolshoh)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/iqbolshoh)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/+998997799333)
