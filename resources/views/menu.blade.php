@@ -11,7 +11,7 @@
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
-            <!-- Milliy taomlar -->
+            <!-- Uzbek national dishes -->
             <div>
                 <h2 class="text-3xl font-serif font-bold mb-8 border-b-2 border-gold pb-3 inline-block">Milliy taomlar</h2>
                 <div class="space-y-8">
@@ -53,7 +53,7 @@
                 </div>
             </div>
 
-            <!-- Yevropa taomlari -->
+            <!-- European dishes -->
             <div>
                 <h2 class="text-3xl font-serif font-bold mb-8 border-b-2 border-gold pb-3 inline-block">Yevropa oşxonasi</h2>
                 <div class="space-y-8">
@@ -96,7 +96,7 @@
             </div>
         </div>
 
-        <!-- Ichimliklar -->
+        <!-- Drinks -->
         <div class="mt-20">
             <h2 class="text-3xl font-serif font-bold mb-8 text-center">Içimliklar</h2>
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">

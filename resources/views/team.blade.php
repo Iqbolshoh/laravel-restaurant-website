@@ -9,7 +9,7 @@
         <p class="text-gray-500 max-w-2xl mx-auto mb-16">Har biri öz sohasining ustasi. Ta'm va xizmatdagi mukammallik siri.</p>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
-            <!-- A'zo 1 - Bosh oshpaz (Erkak) -->
+            <!-- Member 1 - head chef -->
             <div class="team-card group">
                 <div class="relative w-48 h-48 mx-auto rounded-full overflow-hidden mb-5 border-4 border-gold/30 group-hover:border-gold transition">
                     <img src="https://images.unsplash.com/photo-1583394293214-28ded15ee548?w=200&h=200&fit=crop&auto=format" 
@@ -24,7 +24,7 @@
                 <p class="text-sm text-gray-500 mt-2">15 yillik tajriba, Yevropa oşxonalarida malaka oşirgan.</p>
             </div>
             
-            <!-- A'zo 2 - Sous-oshpaz (Ayol) -->
+            <!-- Member 2 - sous chef -->
             <div class="team-card group">
                 <div class="relative w-48 h-48 mx-auto rounded-full overflow-hidden mb-5 border-4 border-gold/30 group-hover:border-gold transition">
                     <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=200&h=200&fit=crop&auto=format" 
@@ -39,7 +39,7 @@
                 <p class="text-sm text-gray-500 mt-2">Milliy taomlar böyiça mutaxassis, 8 yillik tajriba.</p>
             </div>
             
-            <!-- A'zo 3 - Restoran menejeri (Erkak) -->
+            <!-- Member 3 - restaurant manager -->
             <div class="team-card group">
                 <div class="relative w-48 h-48 mx-auto rounded-full overflow-hidden mb-5 border-4 border-gold/30 group-hover:border-gold transition">
                     <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&h=200&fit=crop&auto=format" 
@@ -54,7 +54,7 @@
                 <p class="text-sm text-gray-500 mt-2">Mehmonlarga yuqori darajadagi xizmat uçun mas'ul.</p>
             </div>
             
-            <!-- A'zo 4 - Qandolatchi (Ayol) -->
+            <!-- Member 4 - pastry chef -->
             <div class="team-card group">
                 <div class="relative w-48 h-48 mx-auto rounded-full overflow-hidden mb-5 border-4 border-gold/30 group-hover:border-gold transition">
                     <img src="https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=200&h=200&fit=crop&auto=format" 

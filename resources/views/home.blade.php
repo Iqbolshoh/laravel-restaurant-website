@@ -3,19 +3,19 @@
 @section('title', 'Boş sahifa | Restoran Website')
 
 @section('content')
-<!-- Hero bo'limi banner rasm bilan -->
+<!-- Hero section with a banner photo -->
 <section class="relative h-[85vh] flex items-center justify-center text-white">
-    <!-- Banner rasm orqa fon -->
+    <!-- Banner photo background -->
     <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1920&h=1080&fit=crop&auto=format"
         alt="Restoran içki körinişi"
         class="absolute inset-0 w-full h-full object-cover"
         loading="eager"
         width="1920"
         height="1080">
-    <!-- Qoraytiruvchi overlay -->
+    <!-- Darkening overlay -->
     <div class="absolute inset-0 bg-black/60 backdrop-brightness-50"></div>
 
-    <!-- Matn kontenti -->
+    <!-- Text content -->
     <div class="relative z-10 text-center px-4 max-w-4xl mx-auto">
         <h1 class="text-5xl md:text-7xl font-serif font-bold mb-6 leading-tight">Haqiqiy ta'm sari <br> <span class="text-gold">sayohat</span></h1>
         <p class="text-lg md:text-xl text-gray-200 mb-10 max-w-2xl mx-auto">Restoran Website restorani — 2010 yildan beri milliy taomlar va zamonaviy Yevropa oşxonasining uyğunligi.</p>
@@ -30,7 +30,7 @@
     </div>
 </section>
 
-<!-- Nega biz? -->
+<!-- Why us -->
 <section class="py-20 md:py-28 bg-white">
     <div class="max-w-7xl mx-auto px-4 text-center">
         <h2 class="text-3xl md:text-5xl font-serif font-bold text-dark mb-16">Nega aynan <span class="text-gold">Restoran Website?</span></h2>
@@ -54,7 +54,7 @@
     </div>
 </section>
 
-<!-- Mashhur taomlar -->
+<!-- Popular dishes -->
 <section class="py-20 bg-cream">
     <div class="max-w-7xl mx-auto px-4 text-center">
         <h2 class="text-3xl md:text-5xl font-serif font-bold mb-6">Sevimli taomlar</h2>
